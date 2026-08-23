@@ -23,4 +23,13 @@ export const campusActivities = [
     status: 'GET FOOD',
     accent: '#FB923C',
   },
+
+  {
+  id: '4',
+  emoji: '🎤',
+  title: 'Open Mic Night',
+  description: 'Catch student performers, music, comedy, and spoken word.',
+  status: 'TONIGHT',
+  accent: '#F472B6',
+},
 ];
